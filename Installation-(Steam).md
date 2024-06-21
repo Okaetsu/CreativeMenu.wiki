@@ -10,7 +10,7 @@
 ## Install UE4SS:
 
 1. [Get the latest UE4SS release from GitHub](https://github.com/UE4SS-RE/RE-UE4SS/releases)﻿﻿ (3.0.1 Currently).
-2. Extract UE4SS_v3.0.1.zip to Palworld\Pal\Binaries\Win64
+2. Extract UE4SS_v3.0.1.zip to Palworld\Pal\Binaries\Win64 and make sure the folder looks like the image below.
 
 ![image](https://github.com/Okaetsu/CreativeMenu/assets/111317036/9f4d6f41-87fb-495a-b41d-49ba9e99590d)
 
