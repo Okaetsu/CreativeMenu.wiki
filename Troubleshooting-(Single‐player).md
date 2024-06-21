@@ -1,1 +1,34 @@
-WIP
+## Game crashes on start or during world load
+Change bUseUObjectArrayCache to false in 'UE4SS-Settings.ini', if this doesn't work then you have an outdated mod somewhere causing the issues. Remove all mods and add them back one by one until you figure out what's causing the crashes.
+
+## Menu doesn't show up when pressing F1
+This means that CreativeMenu.pak isn't either present or it's not being loaded. It's caused by one of these cases:
+- You didn't follow the installation instructions properly. Verify that CreativeMenu.pak is in LogicMods as seen in the image below.
+![image](https://github.com/Okaetsu/CreativeMenu/assets/111317036/3b641be5-13b7-4e16-bf69-1e7e02c4e9d2)
+
+- mods.txt is empty, I am not really sure why people are having this issue, but you should have the following inside the mods.txt:
+
+```
+CheatManagerEnablerMod : 1
+ActorDumperMod : 0
+ConsoleCommandsMod : 1
+ConsoleEnablerMod : 1
+SplitScreenMod : 0
+LineTraceMod : 0
+BPModLoaderMod : 1
+BPML_GenericFunctions : 1
+jsbLuaProfilerMod : 0
+
+
+
+
+; Built-in keybinds, do not move up!
+Keybinds : 1
+```
+![image](https://github.com/Okaetsu/CreativeMenu/assets/111317036/ee85229d-539c-490c-9a18-0eb1d9e42464)
+
+- You went ahead and edited mods.txt, you should NEVER touch this file ever because it will break things if you don't know what you're doing. It doesn't matter if X mod is telling you to change things in mods.txt, do not touch this file ever. If this is the case then you most likely have BPModLoaderMod set to 0, ensure it is set to 1 as seen in the image in the previous point.
+
+- You are missing BPModLoaderMod in your Mods folder. I've seen cases where people have deleted the Mods that come with UE4SS thinking that they are optional. Do not delete any of the mods that come with UE4SS because this will once again break things. If this is the case then reinstall UE4SS.
+
+- You installed my temporary BPModLoaderMod fix as a client. This fix is not meant to be installed as a client, redownload UE4SS and replace BPModLoaderMod with the original one.
