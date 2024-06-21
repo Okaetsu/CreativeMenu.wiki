@@ -1,3 +1,5 @@
+**DISCLAIMER: THIS MOD DOESN'T WORK ON LINUX SERVERS BECAUSE UE4SS DOESN'T SUPPORT LINUX YET, IT IS BEING WORKED ON HOWEVER!**
+
 ## Cannot obtain items and Pals are not spawning
 This is a pretty common issue even if the mod was installed properly, you can try the following things to fix it:
 
@@ -5,8 +7,26 @@ This is a pretty common issue even if the mod was installed properly, you can tr
 
 - Check UE4SS.log and see if it hangs around `Event loop start`, if this is the case then this means LogicMods aren't being loaded at all and you'll have to install the temporary BPModLoaderMod fix. I recommend installing the fix regardless.
 
-- 
+- Make sure mods.txt has the following inside it:
 
-# Cannot connect to the server after installing UE4SS
+```
+CheatManagerEnablerMod : 1
+ActorDumperMod : 0
+ConsoleCommandsMod : 1
+ConsoleEnablerMod : 1
+SplitScreenMod : 0
+LineTraceMod : 0
+BPModLoaderMod : 1
+BPML_GenericFunctions : 1
+jsbLuaProfilerMod : 0
+
+
+
+
+; Built-in keybinds, do not move up!
+Keybinds : 1
+```
+
+## Cannot connect to the server after installing UE4SS
 - This is an issue with UE4SS that was fixed in one of the experimental versions, install the experimental version mentioned [here in a comment by UE4SS](https://github.com/UE4SS-RE/RE-UE4SS/issues/452#issuecomment-2039025676) and you should be able to connect to the server again.
 ![image](https://github.com/Okaetsu/CreativeMenu/assets/111317036/bd88ab71-52e6-4be5-a49a-3f6aa1749b2d)
