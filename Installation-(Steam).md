@@ -21,3 +21,5 @@
 1. Download [CreativeMenu (Steam) on NexusMods](https://www.nexusmods.com/palworld/mods/703?tab=files) and unzip the file.
 2. Drag the unzipped 'Pal' folder to 'Palworld' folder.
 3. Done.
+
+[Video](https://www.youtube.com/watch?v=3u0zCAtCH80)
