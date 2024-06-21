@@ -3,7 +3,7 @@ Change bUseUObjectArrayCache to false in 'UE4SS-Settings.ini', if this doesn't w
 
 ## Menu doesn't show up when pressing F1
 This means that CreativeMenu.pak isn't either present or it's not being loaded. It's caused by one of these cases:
-- You didn't follow the installation instructions properly. Verify that CreativeMenu.pak is in LogicMods as seen in the image below.
+- You didn't follow the installation instructions properly. Verify that CreativeMenu.pak is in LogicMods as seen in the image below.  
 ![image](https://github.com/Okaetsu/CreativeMenu/assets/111317036/3b641be5-13b7-4e16-bf69-1e7e02c4e9d2)
 
 - mods.txt is empty, I am not really sure why people are having this issue, but you should have the following inside the mods.txt:
