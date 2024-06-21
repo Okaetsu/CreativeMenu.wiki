@@ -2,6 +2,7 @@
 Change bUseUObjectArrayCache to false in 'UE4SS-Settings.ini', if this doesn't work then you have an outdated mod somewhere causing the issues. Remove all mods and add them back one by one until you figure out what's causing the crashes.
 
 ## Menu doesn't show up when pressing F1
+### Test
 This means that CreativeMenu.pak isn't either present or it's not being loaded. It's caused by one of these cases:
 - You didn't follow the installation instructions properly. Verify that CreativeMenu.pak is in LogicMods as seen in the image below.  
 ![image](https://github.com/Okaetsu/CreativeMenu/assets/111317036/3b641be5-13b7-4e16-bf69-1e7e02c4e9d2)
@@ -32,3 +33,5 @@ Keybinds : 1
 - You are missing BPModLoaderMod in your Mods folder. I've seen cases where people have deleted the Mods that come with UE4SS thinking that they are optional. Do not delete any of the mods that come with UE4SS because this will once again break things. If this is the case then reinstall UE4SS.
 
 - You installed my temporary BPModLoaderMod fix as a client. This fix is not meant to be installed as a client, redownload UE4SS and replace BPModLoaderMod with the original one.
+
+- You have mods that shouldn't be in LogicMods. Generally anything ending with _P should be in the 'Paks' folder rather than the 'LogicMods' folder as these are 'patch mods' rather than UE4SS mods, but of course this isn't as simple anymore because people started adding _P to LogicMods even though this is specifically reserved for [Unreal's built-in modding system.](https://docs.unrealengine.com/4.27/en-US/SharingAndReleasing/Patching/GeneralPatching/HowToCreatePatch/)
