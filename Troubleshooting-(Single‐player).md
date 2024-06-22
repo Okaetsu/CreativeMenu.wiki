@@ -1,5 +1,7 @@
 ## Game crashes on start or during world load
-Change bUseUObjectArrayCache to false in 'UE4SS-Settings.ini', if this doesn't work then you have an outdated mod somewhere causing the issues. Remove all mods and add them back one by one until you figure out what's causing the crashes.
+- Change bUseUObjectArrayCache to false in 'UE4SS-Settings.ini', if this doesn't work then you have an outdated mod somewhere causing the issues. Remove all mods and add them back one by one until you figure out what's causing the crashes.
+
+- Make sure you don't have xinput1_3.dll and dwmapi.dll in the same folder. If you do then delete xinput1_3.dll as this is an older version of UE4SS (2.5.2) and you have no reason to be on this old version plus it conflicts with the newer dwmapi.dll version (3.0.0+). These are located in the same folder where you installed UE4SS.
 
 ## Menu doesn't show up when pressing F1
 This means that CreativeMenu.pak isn't either present or it's not being loaded. It's caused by one of these cases:
