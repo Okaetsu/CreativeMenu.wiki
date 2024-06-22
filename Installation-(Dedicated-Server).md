@@ -20,6 +20,20 @@ I don't have any examples at hand since different hosting providers have differe
 
 ![image](https://github.com/Okaetsu/CreativeMenu/assets/111317036/1e402e9d-7b14-42e9-9838-ea076c739daf)
 
+## Installing BPModLoaderMod Fix (Important)
+
+There's an issue with UE4SS not being able to load LogicMods properly on Dedicated Servers due to the map sometimes loading too fast. I've made a temporary fix for it [over here](https://github.com/Okaetsu/RE-UE4SS/blob/logicmod-temp-fix/assets/Mods/BPModLoaderMod/Scripts/main.lua).
+
+1. Download the main.lua
+
+![](https://i.ibb.co/3FD3RNY/BPMod-Loader-Mod-Fix-Downloading.png)
+
+2. Navigate back to the Mods folder for your server and replace the main.lua in BPModLoaderMod with the main.lua you just downloaded.
+
+![](https://i.ibb.co/6RQR40J/BPMod-Loader-Mod-Fix-Installing.png)
+
+3. Done. This should also fix other LogicMods not working on your Dedicated Server.
+
 ## Installing the Mod (Manual)
 
 1. Download [CreativeMenu (Steam) on NexusMods](https://www.nexusmods.com/palworld/mods/703?tab=files) and unzip the file.
