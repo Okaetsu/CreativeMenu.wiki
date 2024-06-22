@@ -17,7 +17,7 @@ Yes, I use it myself and I will keep this section updated as the game updates.
 They get added automatically as the mod pulls information from the game's database.
 
 ## Mod isn't working, what do I do?
-Yes it works, go through the installation steps properly and if that did not work then read the troubleshooting. I'm not here to hold your hand because I'm not your parent.
+Yes it works, go through the installation steps properly and if that did not work then read the troubleshooting. I'm not here to hold your hand because I'm not your parent. No, but for real, I have done this way too many times already and I need to focus on other things.
 
 ## Why are you not responding to comments on NexusMods? (Do I really have to add this?)
 I have a lot of things going on currently and I honestly don't feel like putting time into repeating the same thing I've said the past 300+ times regarding installation or any issues that have been covered already. It's also part of the reason why I decided to put up this wiki as compiling all of this info into a comment on NexusMods is difficult and this makes it much easier to find/organize things.
