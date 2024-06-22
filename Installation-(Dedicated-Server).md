@@ -3,6 +3,10 @@ These are the current providers I know that support UE4SS and mods, I'm sure the
 - GPortal (Choose Windows)
 - DatHost (Choose Windows)
 
+Before purchasing a server, make sure it atleast supports mods. You can message them directly or look for any mentions of UE4SS support. If the server doesn't have support for UE4SS, then you won't be able to use CreativeMenu either.
+
+Linux is not supported by UE4SS currently, but is being worked on, so you'll have to look for a server that runs on Windows or Wine (Linux).
+
 ## Locating PalServer's root folder
 
 I don't have any examples at hand since different hosting providers have different folder structures, but generally you're looking for the folder that has Engine, Pal folders and PalServer.exe in it.
