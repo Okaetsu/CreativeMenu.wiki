@@ -8,10 +8,16 @@ Yes, as long as the Dedicated Server also has the mod and you are an admin. If y
 No and I will make sure it never will. Don't cheat to ruin the experience of other people.
 
 ## Does this mod work in Co-Op?
-Yes, as long as the person hosting the Co-Op world has the mod.
+Yes, as long as the person hosting the Co-Op world has the mod. I am planning to make changes regarding the mod permissions in Co-Op because people seem to have nefarious thoughts when in other people's worlds.
 
 ## Does this mod work in Patch 0.2.4.x?
 Yes, I use it myself and I will keep this section updated as the game updates.
 
 ## Will you add new Pals/Items to the menu?
 They get added automatically as the mod pulls information from the game's database.
+
+## Mod isn't working, what do I do?
+Yes it works, go through the installation steps properly and if that did not work then read the troubleshooting. I'm not here to hold your hand because I'm not your parent.
+
+## Why are you not responding to comments on NexusMods? (Do I really have to add this?)
+I have a lot of things going on currently and I honestly don't feel like putting time into repeating the same thing I've said the past 300+ times regarding installation or any issues that have been covered already. It's also part of the reason why I decided to put up this wiki as compiling all of this info into a comment on NexusMods is difficult and this makes it much easier to find/organize things.
