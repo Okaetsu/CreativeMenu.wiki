@@ -34,6 +34,8 @@ There's an issue with UE4SS not being able to load LogicMods properly on Dedicat
 
 3. Done. This should also fix other LogicMods not working on your Dedicated Server.
 
+[Video for installing the BPModLoaderMod Fix](https://www.youtube.com/watch?v=5twIGp3Wnag)
+
 ## Installing the Mod (Manual)
 
 1. Download [CreativeMenu (Steam) on NexusMods](https://www.nexusmods.com/palworld/mods/703?tab=files) and unzip the file.
