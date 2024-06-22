@@ -3,6 +3,8 @@
 
 - Make sure you don't have xinput1_3.dll and dwmapi.dll in the same folder. If you do then delete xinput1_3.dll as this is an older version of UE4SS (2.5.2) and you have no reason to be on this old version plus it conflicts with the newer dwmapi.dll version (3.0.0+). These are located in the same folder where you installed UE4SS.
 
+- You have a UE4SS_Signatures folder in your UE4SS installation folder in which case delete the UE4SS_Signatures folder. It is not needed anymore with UE4SS 3.0.0+ despite what some mods might be saying and will only cause issues.
+
 ## Menu doesn't show up when pressing F1
 This means that CreativeMenu.pak isn't either present or it's not being loaded. It's caused by one of these cases:
 - You didn't follow the installation instructions properly. Verify that CreativeMenu.pak is in LogicMods as seen in the image below.  
