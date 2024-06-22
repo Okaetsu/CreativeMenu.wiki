@@ -15,3 +15,9 @@ I don't have any examples at hand since different hosting providers have differe
 2. Extract UE4SS_v3.0.1-39-g3320fc1.zip to Pal\Binaries\Win64 and make sure the folder looks like the image below.
 
 ![image](https://github.com/Okaetsu/CreativeMenu/assets/111317036/1e402e9d-7b14-42e9-9838-ea076c739daf)
+
+## Installing the Mod (Manual)
+
+1. Download [CreativeMenu (Steam) on NexusMods](https://www.nexusmods.com/palworld/mods/703?tab=files) and unzip the file.
+2. Drag the unzipped 'Pal' folder to the root folder of your server as mentioned in the [first section](#locating-palservers-root-folder). (If it asks you to overwrite, click yes.)
+3. Done.
