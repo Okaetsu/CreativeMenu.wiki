@@ -12,3 +12,6 @@ Yes, as long as the person hosting the Co-Op world has the mod.
 
 ## Does this mod work in Patch 0.2.4.x?
 Yes, I use it myself and I will keep this section updated as the game updates.
+
+## Will you add new Pals/Items to the menu?
+They get added automatically as the mod pulls information from the game's database.
