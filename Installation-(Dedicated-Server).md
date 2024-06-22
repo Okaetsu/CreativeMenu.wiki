@@ -41,3 +41,5 @@ There's an issue with UE4SS not being able to load LogicMods properly on Dedicat
 1. Download [CreativeMenu (Steam) on NexusMods](https://www.nexusmods.com/palworld/mods/703?tab=files) and unzip the file.
 2. Drag the unzipped 'Pal' folder to the root folder of your server as mentioned in the [first section](#locating-palservers-root-folder). (If it asks you to overwrite, click yes.)
 3. Done.
+
+[Video for installing the mod](https://www.youtube.com/watch?v=8rsSvSfFoAc)
