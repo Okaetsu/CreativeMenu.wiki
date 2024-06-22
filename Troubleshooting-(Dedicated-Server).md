@@ -27,6 +27,8 @@ jsbLuaProfilerMod : 0
 Keybinds : 1
 ```
 
+- Make sure BPModLoaderMod exists within the Mods folder in `{root_of_your_palserver}\Pal\Binaries\Win64\Mods`. If it doesn't exist then you'll have to [redownload UE4SS](https://github.com/Okaetsu/CreativeMenu/wiki/Installation-(Dedicated-Server)#installing-ue4ss-important) to get another copy of BPModLoaderMod (Make sure to install the [BPModLoaderMod Fix](https://github.com/Okaetsu/CreativeMenu/wiki/Installation-(Dedicated-Server)#installing-bpmodloadermod-fix-important) after you've done it)
+
 ## Cannot connect to the server after installing UE4SS
 - This is an issue with UE4SS that was fixed in one of the experimental versions, install the experimental version mentioned [here in a comment by UE4SS](https://github.com/UE4SS-RE/RE-UE4SS/issues/452#issuecomment-2039025676) and you should be able to connect to the server again.
 ![image](https://github.com/Okaetsu/CreativeMenu/assets/111317036/bd88ab71-52e6-4be5-a49a-3f6aa1749b2d)
