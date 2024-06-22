@@ -5,7 +5,7 @@ These are the current providers I know that support UE4SS and mods, I'm sure the
 
 Before purchasing a server, make sure it atleast supports mods. You can message them directly or look for any mentions of UE4SS support. If the server doesn't have support for UE4SS, then you won't be able to use CreativeMenu either.
 
-Linux is not supported by UE4SS currently, but is being worked on, so you'll have to look for a server that runs on Windows or Wine (Linux).
+Linux is not supported by UE4SS currently, but is being worked on, so you'll have to look for a server that runs on Windows or Wine (Linux Windows Emulator).
 
 ## Locating PalServer's root folder
 
