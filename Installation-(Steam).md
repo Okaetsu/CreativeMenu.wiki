@@ -22,4 +22,4 @@
 2. Drag the unzipped 'Pal' folder to 'Palworld' folder. (If it asks you to overwrite, click yes.)
 3. Done.
 
-[Video](https://www.youtube.com/watch?v=3u0zCAtCH80)
+[Video for installing the mod](https://www.youtube.com/watch?v=3u0zCAtCH80)
