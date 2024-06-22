@@ -1,5 +1,5 @@
 ## Does this mod work on Dedicated Servers?
-Yes, as long as the Dedicated Server also has the mod and you are an admin. If you're the owner of the Dedicated Server, refer to the [installation page](https://github.com/Okaetsu/CreativeMenu/wiki/Installation-(Dedicated-Server)).
+Yes, as long as the Dedicated Server also has the mod and you are an admin. If you're the owner of the Dedicated Server, refer to the [installation page](https://github.com/Okaetsu/CreativeMenu/wiki/Installation-(Dedicated-Server)). If you're having issues with using the mod after installing it, refer to the [troubleshooting page](https://github.com/Okaetsu/CreativeMenu/wiki/Troubleshooting-(Dedicated-Server)).
 
 ## Does this mod work in Co-Op?
 Yes, as long as the person hosting the Co-Op world has the mod.
