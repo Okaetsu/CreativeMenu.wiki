@@ -13,7 +13,7 @@ I don't have any examples at hand since different hosting providers have differe
 
 ![image](https://github.com/Okaetsu/CreativeMenu/assets/111317036/b97470b9-68d2-46ee-b4b4-84ea073afe34)
 
-## Installing UE4SS
+## Installing UE4SS (Important)
 
 1. [Get this experimental version of UE4SS](https://github.com/UE4SS-RE/RE-UE4SS/issues/452#issuecomment-2039025676), this step is necessary because you'll otherwise have issues connecting to your server. Link should take you directly to a comment by UE4SS with the download. In case it's hidden or you have trouble finding it, here's a [direct link to it](https://github.com/UE4SS-RE/RE-UE4SS/releases/download/experimental/UE4SS_v3.0.1-39-g3320fc1.zip).
 2. Extract UE4SS_v3.0.1-39-g3320fc1.zip to Pal\Binaries\Win64 and make sure the folder looks like the image below.
