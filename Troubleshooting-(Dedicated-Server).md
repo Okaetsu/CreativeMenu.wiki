@@ -3,7 +3,7 @@
 ## Cannot obtain items and Pals are not spawning
 This is a pretty common issue even if the mod was installed properly, you can try the following things to fix it:
 
-- Ensure the mod was [installed correctly](https://github.com/Okaetsu/CreativeMenu/wiki/Installation-(Dedicated-Server)).
+- Ensure the mod and UE4SS was [installed correctly](https://github.com/Okaetsu/CreativeMenu/wiki/Installation-(Dedicated-Server)).
 
 - Check UE4SS.log and see if it hangs around `Event loop start`, if this is the case then this means LogicMods aren't being loaded at all and you'll have to install the [temporary BPModLoaderMod fix](https://github.com/Okaetsu/CreativeMenu/wiki/Installation-(Dedicated-Server)#installing-bpmodloadermod-fix-important). I recommend installing the fix regardless.
 
