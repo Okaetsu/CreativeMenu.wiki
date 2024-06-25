@@ -22,6 +22,8 @@ I don't have any examples at hand since different hosting providers have differe
 
 ## Installing BPModLoaderMod Fix (Important)
 
+NOTE: THIS IS MEANT TO BE INSTALLED IN THE SERVER'S FILES, DO NOT INSTALL AS A CLIENT.
+
 There's an issue with UE4SS not being able to load LogicMods properly on Dedicated Servers due to the map sometimes loading too fast. I've made a temporary fix for it [over here](https://github.com/Okaetsu/RE-UE4SS/blob/logicmod-temp-fix/assets/Mods/BPModLoaderMod/Scripts/main.lua).
 
 1. Download the main.lua
