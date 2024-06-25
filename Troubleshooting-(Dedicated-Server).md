@@ -7,7 +7,7 @@ This is a pretty common issue even if the mod was installed properly, you can tr
 
 - Check if your server provider supports UE4SS.
 
-- Check UE4SS.log and see if it hangs around `Event loop start`, if this is the case then this means LogicMods aren't being loaded at all and you'll have to install the [temporary BPModLoaderMod fix](https://github.com/Okaetsu/CreativeMenu/wiki/Installation-(Dedicated-Server)#installing-bpmodloadermod-fix-important). I recommend installing the fix regardless.
+- Check UE4SS.log and see if it hangs around `Event loop start`, if this is the case then this means LogicMods aren't being loaded at all and you'll have to install the [temporary BPModLoaderMod fix](https://github.com/Okaetsu/CreativeMenu/wiki/Installation-(Dedicated-Server)#installing-bpmodloadermod-fix-important). I recommend installing the fix regardless. DO NOT INSTALL AS A CLIENT, THIS IS MEANT TO BE IN SERVER'S FILES.
 
 - Make sure `{root_of_your_palserver}\Pal\Binaries\Win64\Mods\mods.txt` has the following inside it in:
 
