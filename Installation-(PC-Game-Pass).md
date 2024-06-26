@@ -1,5 +1,7 @@
 Credits: NorskPL (Thank you!)
 
+[Video Version of the Guide](https://www.youtube.com/watch?v=v1Ngp-oys30)
+
 # Locating Palworld's installation folder
 
 1. Run the Xbox app from start menu
@@ -21,3 +23,21 @@ Credits: NorskPL (Thank you!)
 5. Double click on Palworld game folder, open content directory and voila you're in the root folder of the game.
 
 ![image](https://github.com/Okaetsu/CreativeMenu/assets/111317036/8910a8b4-2693-45de-8bb6-c67ec372b9e1)
+
+# Install UE4SS
+
+1. [Get the latest UE4SS release from GitHub](https://github.com/UE4SS-RE/RE-UE4SS/releases)﻿﻿ (3.0.1 Currently).
+
+2. Extract contents of the UE4SS zip to {root_folder}\Pal\Binaries\WinGDK and make sure the folder looks like the image below.
+
+![image](https://github.com/Okaetsu/CreativeMenu/assets/111317036/942fe6ef-cddc-4ce8-ada7-72f4e60fbd7e)
+
+3. Adjust bUseUObjectArrayCache to false in 'UE4SS-Settings.ini'
+
+# Install the Mod
+
+1. Download [CreativeMenu (Game Pass) on NexusMods](https://www.nexusmods.com/palworld/mods/703?tab=files) and unzip the file.
+
+2. Drag the 'Pal' folder from the zip to the root folder that we discovered in 'Locating Palworld's installation folder' step. (If it asks you to overwrite, click yes.)
+
+3. Done.
