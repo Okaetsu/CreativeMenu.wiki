@@ -5,6 +5,8 @@
 
 - You might have a UE4SS_Signatures folder in your UE4SS installation folder in which case delete the UE4SS_Signatures folder. It is not needed anymore with UE4SS 3.0.0+ despite what some mods might be saying and will only cause issues.
 
+- You have outdated mods, remove all of them and add them back in one by one until the crashes start to occur again to figure out which mod is causing issues.
+
 ## Menu doesn't show up when pressing F1
 This means that CreativeMenu.pak isn't either present or it's not being loaded. It's caused by one of these cases:
 - You didn't follow the installation instructions properly. Verify that CreativeMenu.pak is in LogicMods as seen in the image below.  
