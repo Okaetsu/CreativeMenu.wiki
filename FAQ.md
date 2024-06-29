@@ -4,6 +4,8 @@ F1 opens the menu assuming you installed it correctly. Refer to the [troubleshoo
 ## Does this mod work on Dedicated Servers?
 Yes, as long as the Dedicated Server also has the mod and you are an admin. If you're the owner of the Dedicated Server, refer to the [installation page](https://github.com/Okaetsu/CreativeMenu/wiki/Installation-(Dedicated-Server)). If you're having issues with using the mod after installing it, refer to the [troubleshooting page](https://github.com/Okaetsu/CreativeMenu/wiki/Troubleshooting-(Dedicated-Server)) for dedicated server.
 
+Clients don't need the mod unless they want to use it themselves (Must be admin).
+
 ## Does this mod work on Official Servers?
 No and I will make sure it never will. Don't cheat to ruin the experience of other people.
 
