@@ -8,7 +8,10 @@
 - You have outdated mods, remove all of them and add them back in one by one until the crashes start to occur again to figure out which mod is causing issues.
 
 ## Menu doesn't show up when pressing F1
-This means that CreativeMenu.pak isn't either present or it's not being loaded. It's caused by one of these cases:
+This could be caused by the following:
+
+- If you're on a laptop then there's a chance you might want to change the keybind to something other than F1 or you don't have an F1 key in the first place, in which case you can change it. See the [FAQ section](https://github.com/Okaetsu/CreativeMenu/wiki/FAQ#can-i-change-the-keybind-to-be-something-other-than-f1) on how to change the keybind.
+
 - You didn't follow the installation instructions properly. Verify that CreativeMenu.pak is in LogicMods as seen in the image below.  
 ![image](https://github.com/Okaetsu/CreativeMenu/assets/111317036/3b641be5-13b7-4e16-bf69-1e7e02c4e9d2)
 
