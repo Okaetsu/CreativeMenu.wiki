@@ -43,6 +43,8 @@ There's an issue with UE4SS not being able to load LogicMods properly on Dedicat
 
 ## Installing the Mod (Manual)
 
+NOTE: It doesn't matter if the server is Xbox/Game Pass or Steam, you will always want the Steam version of the mod on the server itself. I will keep this note updated in case this changes in the future.
+
 1. Download [CreativeMenu (Steam) on NexusMods](https://www.nexusmods.com/palworld/mods/703?tab=files) and unzip the file.
 2. Drag the unzipped 'Pal' folder to the root folder of your server as mentioned in the [first section](#locating-palservers-root-folder). (If it asks you to overwrite, click yes.)
 3. Done.
