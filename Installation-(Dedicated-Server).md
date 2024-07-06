@@ -7,6 +7,9 @@ Before purchasing a server, make sure it atleast supports mods. You can message 
 
 Linux is not supported by UE4SS currently, but is being worked on, so you'll have to look for a server that runs on Windows or Wine (Linux Windows Emulator).
 
+## A note about uploading files to an external server
+If you're using a hosting provider, before uploading any files to the server, if you're able to, use an FTP program (WinSCP/FileZilla) to upload your files because often times the online file manager for most providers isn't doing what it's supposed to and you'll just end up with 0KB empty/corrupted files.
+
 ## Locating PalServer's root folder
 
 I don't have any examples at hand since different hosting providers have different folder structures, but generally you're looking for the folder that has Engine, Pal folders and PalServer.exe in it.
