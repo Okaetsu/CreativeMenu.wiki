@@ -1,5 +1,5 @@
 ## How do I open the menu?
-F1 opens the menu assuming you installed it correctly. Refer to the [troubleshooting page](https://github.com/Okaetsu/CreativeMenu/wiki/Troubleshooting-(Single%E2%80%90player)) for single-player if you're having issues.
+F1 opens the menu assuming you installed it correctly. Refer to the [troubleshooting page](https://github.com/Okaetsu/CreativeMenu/wiki/Troubleshooting-(Single%E2%80%90player)) for single-player if you're having issues. This can now be customized again starting with 0.4 and will be covered in the FAQ question below.
 
 ## Can I change the keybind to be something other than F1?
 Yes, custom keybinds were added back in 0.4 and you can change it in creative-menu-config.lua located in `Pal\Binaries\Win64\Mods\CreativeMenu\Scripts` or `Pal\Binaries\WinGDK\Mods\CreativeMenu\Scripts`.
