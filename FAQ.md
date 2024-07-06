@@ -8,6 +8,9 @@ Yes, custom keybinds were added back in 0.4 and you can change it in creative-me
 
 [Game Pass Location](https://i.ibb.co/6J9w3c8/Creative-Menu-Config-Game-Pass.png)
 
+## When creating Kits for a server, do I edit the server's kits.json or my own?
+Kits are currently clientside which means any changes to the server's kits.json does nothing. Instead you should be editing your local kits.json and it'll send the information to the server.
+
 ## Does this mod work on Dedicated Servers?
 Yes, as long as the Dedicated Server also has the mod and you are an admin. If you're the owner of the Dedicated Server, refer to the [installation page](https://github.com/Okaetsu/CreativeMenu/wiki/Installation-(Dedicated-Server)). If you're having issues with using the mod after installing it, refer to the [troubleshooting page](https://github.com/Okaetsu/CreativeMenu/wiki/Troubleshooting-(Dedicated-Server)) for dedicated server.
 
