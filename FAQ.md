@@ -1,6 +1,13 @@
 ## How do I open the menu?
 F1 opens the menu assuming you installed it correctly. Refer to the [troubleshooting page](https://github.com/Okaetsu/CreativeMenu/wiki/Troubleshooting-(Single%E2%80%90player)) for single-player if you're having issues.
 
+## Can I change the keybind to be something other than F1?
+Yes, custom keybinds were added back in 0.4 and you can change it in creative-menu-config.lua located in `Pal\Binaries\Win64\Mods\CreativeMenu\Scripts` or `Pal\Binaries\WinGDK\Mods\CreativeMenu\Scripts`.
+
+[Steam Location](https://i.ibb.co/2vZ61kv/Creative-Menu-Config-Steam.png)
+
+[Game Pass Location](https://i.ibb.co/6J9w3c8/Creative-Menu-Config-Game-Pass.png)
+
 ## Does this mod work on Dedicated Servers?
 Yes, as long as the Dedicated Server also has the mod and you are an admin. If you're the owner of the Dedicated Server, refer to the [installation page](https://github.com/Okaetsu/CreativeMenu/wiki/Installation-(Dedicated-Server)). If you're having issues with using the mod after installing it, refer to the [troubleshooting page](https://github.com/Okaetsu/CreativeMenu/wiki/Troubleshooting-(Dedicated-Server)) for dedicated server.
 
