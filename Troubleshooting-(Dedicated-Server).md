@@ -34,3 +34,6 @@ Keybinds : 1
 ## Cannot connect to the server after installing UE4SS
 - This is an issue with UE4SS that was fixed in one of the experimental versions, install the experimental version mentioned [here in a comment by UE4SS](https://github.com/UE4SS-RE/RE-UE4SS/issues/452#issuecomment-2039025676) and you should be able to connect to the server again. [Direct link if you can't find it](https://github.com/UE4SS-RE/RE-UE4SS/releases/download/experimental/UE4SS_v3.0.1-39-g3320fc1.zip)
 ![image](https://github.com/Okaetsu/CreativeMenu/assets/111317036/bd88ab71-52e6-4be5-a49a-3f6aa1749b2d)
+
+## What to do if none of this worked?
+Join the [discord server](https://discord.gg/wJ6MmvgzZ2) and send the UE4SS.log file in the #help channel. Instructions on how to find the UE4SS.log file can be found here: [Finding UE4SS.log](https://github.com/Okaetsu/CreativeMenu/wiki/Finding-UE4SS.log)
