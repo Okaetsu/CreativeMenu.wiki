@@ -1,3 +1,5 @@
+[Video Version of the Guide by NorskPL](https://www.youtube.com/watch?v=Nz-tSps5M-M)
+
 ## Locating Palworld's installation folder:
 
 1. Open Steam, right-click on Palworld.
