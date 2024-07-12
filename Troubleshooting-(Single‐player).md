@@ -49,4 +49,4 @@ Keybinds : 1
 ## What to do if none of this worked?
 Join the [discord server](https://discord.gg/wJ6MmvgzZ2) and send the UE4SS.log file in the #help channel. Instructions on how to find the UE4SS.log file can be found here: [Finding UE4SS.log](https://github.com/Okaetsu/CreativeMenu/wiki/Finding-UE4SS.log)
 
-Keep in mind if you're using a pirated copy, you won't be receiving any help.
+Keep in mind if you're using a pirated copy of the game, you won't be receiving any help.
