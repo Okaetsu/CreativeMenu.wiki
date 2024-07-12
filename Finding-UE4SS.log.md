@@ -1,3 +1,5 @@
+If the troubleshooting steps don't work for whatever reason, then join the [Discord Server](https://discord.gg/wJ6MmvgzZ2) if you haven't already and provide a UE4SS.log (Text Document) file in the #help channel. Steps on finding the UE4SS.log can be found below.
+
 # Finding UE4SS.log on Steam Version
 1. Open your Steam Library
 
