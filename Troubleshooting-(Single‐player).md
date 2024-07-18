@@ -7,7 +7,7 @@
 
 - You have outdated mods, remove all of them and add them back in one by one until the crashes start to occur again to figure out which mod is causing issues.
 
-- If the mod is crashing when you're pressing F1, make sure your game is up to date (3.2 Currently) and that you're not using the Steam version of the mod if you're on Game Pass.
+- If the mod is crashing when you're pressing F1, make sure your game is up to date (3.3 Currently) and that you're not using the Steam version of the mod if you're on Game Pass.
 
 ## Menu doesn't show up when pressing F1
 This could be caused by the following:
