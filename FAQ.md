@@ -22,11 +22,14 @@ No and I will make sure it never will. Don't cheat to ruin the experience of oth
 ## Does this mod work in Co-Op?
 Yes, as long as the person hosting the Co-Op world has the mod. I am planning to make changes regarding the mod permissions in Co-Op because people seem to have nefarious thoughts when in other people's worlds.
 
-## Does this mod work in Patch 0.3.4.x?
+## Does this mod work in Patch 0.3.5.x?
 Yes, I use it myself and I will keep this section updated as the game updates.
 
 ## Will you add new Pals/Items to the menu?
 They get added automatically as the mod pulls information from the game's database.
+
+## Why are unreleased Pals (Boltmane, Dragostrophe, etc) not available in the menu?
+I've removed them in Sakurajima patch because PocketPair removed their assets from the game and spawning them in now causes crashes and will corrupt your world permanently. I will not be adding them back in.
 
 ## Mod isn't working, what do I do?
 Yes it works, go through the installation steps properly and if that did not work then read the troubleshooting. I'm not here to hold your hand because I'm not your parent. No, but for real, I have done this way too many times already and I need to focus on other things.
