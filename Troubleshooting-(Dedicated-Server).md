@@ -35,5 +35,8 @@ Keybinds : 1
 - This is an issue with UE4SS that was fixed in one of the experimental versions, install the experimental version mentioned [here in a comment by UE4SS](https://github.com/UE4SS-RE/RE-UE4SS/issues/452#issuecomment-2039025676) and you should be able to connect to the server again. [Direct link if you can't find it](https://github.com/UE4SS-RE/RE-UE4SS/releases/download/experimental/UE4SS_v3.0.1-39-g3320fc1.zip)
 ![image](https://github.com/Okaetsu/CreativeMenu/assets/111317036/bd88ab71-52e6-4be5-a49a-3f6aa1749b2d)
 
+## Getting disconnected from the server as a client after trying to obtain items or pals
+- This happens when the mod version isn't the same for both client and server, make sure both the server and client are on the same version of the mod or this will occur, it is not a bug and is 100% intended behaviour.
+
 ## What to do if none of this worked?
 Join the [discord server](https://discord.gg/wJ6MmvgzZ2) and send the UE4SS.log file in the #help channel. Instructions on how to find the UE4SS.log file can be found here: [Finding UE4SS.log](https://github.com/Okaetsu/CreativeMenu/wiki/Finding-UE4SS.log)
