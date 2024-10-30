@@ -22,7 +22,7 @@ No and I will make sure it never will. Don't cheat to ruin the experience of oth
 ## Does this mod work in Co-Op?
 Yes, as long as the person hosting the Co-Op world has the mod. I am planning to make changes regarding the mod permissions in Co-Op because people seem to have nefarious thoughts when in other people's worlds.
 
-## Does this mod work in Patch 0.3.6.x?
+## Does this mod work in Patch 0.3.10.x?
 Yes, I use it myself and I will keep this section updated as the game updates.
 
 ## Will you add new Pals/Items to the menu?
