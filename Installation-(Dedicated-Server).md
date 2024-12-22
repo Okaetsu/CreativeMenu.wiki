@@ -1,6 +1,5 @@
 ## Hosting providers that are compatible with UE4SS
 These are the current providers I know that support UE4SS and mods, I'm sure there are more and I will add those in as I learn about them:*
-- [Qonzer](https://qonzer.com/aff.php?aff=4) Heavily recommend this one as I use it myself and have never had issues with it. Disclaimer: Affiliate link.
 - GPortal (Choose Windows)
 - DatHost (Choose Windows)
 
