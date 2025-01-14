@@ -2,6 +2,7 @@
 These are the current providers I know that support UE4SS and mods, I'm sure there are more and I will add those in as I learn about them:*
 - GPortal (Choose Windows)
 - DatHost (Choose Windows)
+- BisectHosting
 
 I heavily recommend against purchasing a Nitrado Palworld server as they have no plans of supporting mods even though it's mentioned in their FAQ for 11 months now and their servers frequently get corrupted resulting in a data loss. There have been numerous complaints from people and they choose to do nothing about it. This notice will remain until they fix their services.
 
