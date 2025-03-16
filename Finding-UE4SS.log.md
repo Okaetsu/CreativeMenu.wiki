@@ -11,9 +11,9 @@ Note that if you don't see a UE4SS.log file despite following any of the steps h
 
 ![image](https://github.com/Okaetsu/CreativeMenu/assets/111317036/d256c127-be94-4c99-97e8-0227a3a0b555)
 
-4. Navigate to Pal\Binaries\Win64 and you should see a UE4SS.log in the folder, if you don't see it then your UE4SS isn't working and you need to reinstall it and follow the installation steps fully.
+4. Navigate to Pal\Binaries\Win64\ue4ss and you should see a UE4SS.log in the folder, if you don't see it then your UE4SS isn't working and you need to reinstall it and follow the installation steps fully.
 
-![image](https://github.com/Okaetsu/CreativeMenu/assets/111317036/11b9cfab-ef25-402b-b4e1-cf789bd1919b)
+![image](https://github.com/user-attachments/assets/be50f103-be34-43fa-a372-94b658480436)
 
 # Finding UE4SS.log on Game Pass Version
 1. Open your Xbox App and find Palworld (Game Preview)
