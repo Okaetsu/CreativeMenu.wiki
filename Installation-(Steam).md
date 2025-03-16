@@ -1,1 +1,1 @@
-Use Vortex to install the mod.
+Use Vortex Mod Manager to install the mod.
