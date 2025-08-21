@@ -45,8 +45,3 @@ Keybinds : 1
 - You installed my temporary BPModLoaderMod fix as a client. This fix is not meant to be installed as a client, redownload UE4SS and replace BPModLoaderMod with the original one.
 
 - You have mods that shouldn't be in LogicMods. Generally anything ending with _P should be in the 'Paks' folder rather than the 'LogicMods' folder as these are 'patch mods' rather than UE4SS mods, but of course this isn't as simple anymore because people started adding _P to LogicMods even though this is specifically reserved for [Unreal's built-in modding system.](https://docs.unrealengine.com/4.27/en-US/SharingAndReleasing/Patching/GeneralPatching/HowToCreatePatch/) In this case, refer to each mod's installation guide and install the mods properly.
-
-## What to do if none of this worked?
-Join the [discord server](https://discord.gg/wJ6MmvgzZ2) and send the UE4SS.log file in the #help channel. Instructions on how to find the UE4SS.log file can be found here: [Finding UE4SS.log](https://github.com/Okaetsu/CreativeMenu/wiki/Finding-UE4SS.log)
-
-Keep in mind if you're using a pirated copy of the game, you won't be receiving any help.
