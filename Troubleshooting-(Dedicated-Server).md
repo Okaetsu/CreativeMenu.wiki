@@ -37,6 +37,3 @@ Keybinds : 1
 
 ## Getting disconnected from the server as a client after trying to obtain items or pals
 - This happens when the mod version isn't the same for both client and server, make sure both the server and client are on the same version of the mod or this will occur, it is not a bug and is 100% intended behaviour.
-
-## What to do if none of this worked?
-Join the [discord server](https://discord.gg/wJ6MmvgzZ2) and send the UE4SS.log file in the #help channel. Instructions on how to find the UE4SS.log file can be found here: [Finding UE4SS.log](https://github.com/Okaetsu/CreativeMenu/wiki/Finding-UE4SS.log)
